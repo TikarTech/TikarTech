@@ -8,10 +8,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/TikarTech/krivetka-client"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-krivetka-client-dark.svg"><img src="assets/project-krivetka-client-light.svg" width="49%" alt="krivetka-client"></picture></a>&nbsp;<a href="https://github.com/TikarTech/PhoneCheck"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-phonecheck-dark.svg"><img src="assets/project-phonecheck-light.svg" width="49%" alt="PhoneCheck"></picture></a>
-
-<a href="https://github.com/TikarTech/FirefoxPP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-firefoxpp-dark.svg"><img src="assets/project-firefoxpp-light.svg" width="49%" alt="FirefoxPP"></picture></a>&nbsp;<a href="https://github.com/TikarTech/MyProjects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-myprojects-dark.svg"><img src="assets/project-myprojects-light.svg" width="49%" alt="MyProjects"></picture></a>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
