@@ -1,5 +1,5 @@
 {
- "key": "b2718778",
+ "key": "77e841cd",
  "stars": 1,
  "contributions": 73,
  "repos": 8,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "Java",
-   1867924
+   2122798
   ],
   [
    "HTML",
@@ -19,7 +19,7 @@
   ],
   [
    "GLSL",
-   27654
+   30357
   ],
   [
    "JavaScript",
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -124,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 3
  },
  "pins": [],
