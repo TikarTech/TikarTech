@@ -1,5 +1,5 @@
 {
- "key": "ad4f752",
+ "key": "76ccaff1",
  "stars": 1,
  "contributions": 73,
  "repos": 8,
@@ -113,9 +113,13 @@
    {
     "c": 0,
     "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
     "today": true
    },
-   null,
    null,
    null,
    null,
