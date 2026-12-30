@@ -1,10 +1,14 @@
 {
- "key": "a1e41b8a",
+ "key": "e458f5e7",
  "stars": 1,
- "contributions": 77,
- "repos": 12,
+ "contributions": 78,
+ "repos": 13,
  "followers": 1,
  "languages": [
+  [
+   "Rust",
+   9250216
+  ],
   [
    "Java",
    2152498
@@ -14,24 +18,20 @@
    463699
   ],
   [
+   "GLSL",
+   63192
+  ],
+  [
    "Kotlin",
    50310
   ],
   [
+   "C",
+   50000
+  ],
+  [
    "C#",
    42228
-  ],
-  [
-   "JavaScript",
-   37685
-  ],
-  [
-   "GLSL",
-   30357
-  ],
-  [
-   "C++",
-   17488
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 30,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [],
@@ -148,6 +148,15 @@
    "fork": false,
    "stars": 1,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "taptishka",
+   "url": "https://github.com/TikarTech/taptishka",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
